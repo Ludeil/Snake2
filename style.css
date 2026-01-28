@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #111;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+}
+
+canvas {
+  background: #222;
+  display: block;
+  margin: 20px auto;
+  border: 2px solid #fff;
+}
+
+#secretMessage {
+  margin-top: 20px;
+  color: #ff4d6d;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+#gameOver {
+  margin-top: 20px;
+  color: #ff4d6d;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+button {
+  margin: 5px;
+  padding: 12px 20px;
+  border-radius: 6px;
+  border: none;
+  background: #4fc3f7;
+  color: white;
+  font-size: 18px;
+}
+
+/* Crossbar controller styling */
+#controller {
+  margin-top: 20px;
+  display: inline-block;
+  text-align: center;
+}
+
+#controller button {
+  width: 50px;
+  height: 50px;
+  font-size: 20px;
+  padding: 0;
+  margin: 3px;
+}

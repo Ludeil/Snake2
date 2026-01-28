@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Snake Game - Sorry Edition 🐍</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Snake Game 🐍</h1>
+    <p>Reach 3 points to unlock the secret message!</p>
+    <canvas id="gameCanvas" width="300" height="300"></canvas>
+    <p>Score: <span id="score">0</span></p>
+    <div id="secretMessage" style="display:none;">
+      Karong gabii, wala kuy nakit-an nga moon, nindot tani lantaw rn, 
+      you probably couldn't relate pero I feel miserable right now. Please come back 💔
+      As the night goes on po dili gyud mawala sa akoang hunahuna ang tanan
+      please let me stay until thr intended time.
+      being with you brings out the best in me so.
+      please I still need you.
+      dont leave me.
+      not now.
+    </div>
+    <div id="gameOver" style="display:none;">
+      Game Over 😔<br>
+      Try again?
+      <button onclick="restart()">Restart</button>
+    </div>
+
+    <!-- Crossbar Controller -->
+    <div id="controller">
+      <button id="up">↑</button><br>
+      <button id="left">←</button>
+      <button id="down">↓</button>
+      <button id="right">→</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
